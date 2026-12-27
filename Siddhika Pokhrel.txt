@@ -1,0 +1,166 @@
+
+PERSONAL PROFILE: SIDDHIKA POKHREL
+
+1. INTRODUCTION
+
+Siddhika Pokhrel is a Bachelor of Computer Science and Information Technology (BCSIT) student from Nepal. She is interested in Information Technology, Artificial Intelligence, Data Analysis, Database Management, UI/UX Design and software development.
+
+She enjoys learning practical technical skills and developing projects that solve real-world problems. She is continuously improving her knowledge through academic studies, professional experience and personal projects.
+
+2. EDUCATION
+
+- Currently studying Bachelor of Computer Science and Information Technology (BCSIT).
+- Currently in the fifth semester.
+- Studied Computer Science during higher secondary education (+2).
+- Interested in combining academic knowledge with practical IT skills.
+
+3. PROFESSIONAL EXPERIENCE
+
+A. NABIL BANK
+
+Position: Project Assistant
+Department: Credit Monitoring Unit (CMU)
+Started: April 1, 2026
+
+Responsibilities include:
+
+- Contacting Relationship Officers regarding insurance renewals.
+- Following up on collateral ID updates.
+- Calling customers regarding EMI payments.
+- Preparing daily morning reports.
+- Assigning tasks and coordinating team activities.
+- Tracking completed and pending tasks.
+- Preparing evening progress reports.
+- Reporting work progress to supervisors and the Head of Department.
+
+She has also taken part in a two-day AI training program.
+
+B. RITAMBHARA SCHOOL
+
+Position: Computer Teacher
+Location: Jorpati, Kathmandu, Nepal
+Duration: June 6, 2025 – December 1, 2025
+
+Responsibilities included:
+
+- Teaching computer subjects to students from Grades 2 to 8.
+- Explaining basic computer concepts.
+- Helping students understand practical computer skills.
+- Supporting students during computer lessons.
+
+She left this position to focus on her college schedule.
+
+4. TECHNICAL SKILLS
+
+Programming and Development:
+- Python (learning and practical projects)
+- HTML
+- CSS
+- Java (learning)
+
+Database Management:
+- SQL
+- Microsoft SQL Server Management Studio (SSMS)
+- MongoDB
+- Database design and queries
+- Joins, subqueries and aggregations
+
+Data Analysis and Machine Learning:
+- Microsoft Excel
+- Pandas
+- NumPy
+- Scikit-learn
+- Google Colab
+- Data visualization and analysis
+- Classification and regression models
+
+Application Development:
+- Streamlit
+- Python application development
+- Basic web development
+- RAG chatbot development
+
+5. PROJECTS AND PRACTICAL WORK
+
+A. Diabetes Prediction System
+- Worked with a diabetes dataset.
+- Applied classification algorithms.
+- Practiced Logistic Regression, KNN, Decision Tree, Random Forest and SVM.
+
+B. Financial and Asset Data Regression
+- Practiced regression using financial and asset-related datasets.
+- Compared Linear Regression, Decision Tree, Random Forest and SVR.
+
+C. Nepal Silver Price Forecast Dashboard
+- Developed a Python-based Streamlit dashboard.
+- Worked with historical silver price data and machine learning.
+
+D. Nabil Bank Stock Prediction Dashboard
+- Practiced stock price prediction using machine learning.
+- Used Python and Streamlit.
+
+E. RAG-Based AI Chatbot
+- Currently developing a Retrieval-Augmented Generation chatbot.
+- Using Python and Streamlit.
+- Using OpenRouter for AI-generated answers.
+- Using local Hugging Face embeddings.
+- Using FAISS for vector storage.
+- Supporting PDF, TXT and Markdown documents.
+- Working on source citations and chat history.
+
+F. Other Practical Projects
+- FoodMax website.
+- Python Snake Game.
+- Other beginner programming and web development exercises.
+
+6. ACADEMIC LEARNING
+
+Siddhika has studied and practiced topics including:
+
+- Data Structures and Algorithms.
+- Database Management Systems.
+- Artificial Intelligence.
+- Machine Learning.
+- SQL and MongoDB.
+- Python programming.
+- Mobile application development.
+- Intelligent agents and problem-solving.
+- Knowledge representation and reasoning.
+
+7. INTERESTS
+
+Her technical interests include:
+
+- Artificial Intelligence.
+- Data Analytics.
+- Database Management.
+- Machine Learning.
+- UI/UX Design.
+- Web Development.
+- Practical software development.
+- Building useful AI applications.
+
+8. CAREER DEVELOPMENT
+
+Siddhika is interested in developing a career in the IT field.
+
+She wants to strengthen her programming, database, data analysis and AI skills through practical projects and professional learning.
+
+She values hands-on experience and wants to become confident in solving real-world technical problems.
+
+9. LEARNING STYLE
+
+Siddhika prefers:
+
+- Practical learning rather than only theoretical explanations.
+- Beginner-friendly instructions.
+- Step-by-step guidance.
+- Simple English explanations.
+- Real-world examples.
+- Learning one concept at a time.
+
+10. GENERAL SUMMARY
+
+Siddhika Pokhrel is a BCSIT student with professional experience in banking and previous experience as a computer teacher. She is developing her technical abilities in Python, SQL, databases, data analysis, machine learning and AI application development.
+
+She is interested in technology, continuous learning and building practical projects that connect academic knowledge with real-world applications.
