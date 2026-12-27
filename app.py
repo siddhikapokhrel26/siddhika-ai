@@ -400,7 +400,6 @@ if not st.session_state.messages:
         st.markdown(
             '<div class="subtitle">'
             'Your personal AI assistant. Ask me about Siddhika, '
-            'her education, experience, skills and projects.'
             '</div>',
             unsafe_allow_html=True
         )
