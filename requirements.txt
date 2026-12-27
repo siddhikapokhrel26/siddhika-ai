@@ -8,3 +8,5 @@ langchain-community
 langchain-openai
 langchain-text-splitters
 faiss-cpu
+langchain-huggingface
+sentence-transformers
